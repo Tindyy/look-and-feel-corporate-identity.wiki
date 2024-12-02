@@ -7,11 +7,14 @@ In this sprint i've learned a few new things about designing such as the Gestalt
 
 https://nawallox.github.io/look-and-feel-styleguide/
 We divided the tasks in the team. 
+
 Tessa: fonts
 For the font I used @fontface to link the font-family.
 
 Nawal: Colors
+
 Riley and Stella: buttons, forms and readme.
+
 
 
 ## Gestalte Principles
