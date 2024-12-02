@@ -20,9 +20,11 @@ Riley and Stella: buttons, forms and readme.
 ## Gestalte Principles
 
 ### In class research
-![WhatsApp Image 2024-11-27 at 09 52 34 (1)](https://github.com/user-attachments/assets/27024c9c-f21a-4fff-b690-82a1bb347cba)
+we had to do some research on these principles in class, [Here u can see the notes](https://github.com/Tindyy/look-and-feel-corporate-identity/issues/4#issuecomment-2503310836)
 
-![WhatsApp Image 2024-11-27 at 09 52 34](https://github.com/user-attachments/assets/5a67249c-c369-41b8-9f8e-f59a04ba0062)
+With the new information we had to implement these principles into the design. Here u can see the old design [before](https://github.com/Tindyy/look-and-feel-corporate-identity/issues/4#issue-2690021090) we learned about the gestalte principles.
+
+Here is the [after](https://github.com/Tindyy/look-and-feel-corporate-identity/issues/4#issuecomment-2500442559) and an [explanation](https://github.com/Tindyy/look-and-feel-corporate-identity/issues/4#issuecomment-2503308834)
 
 
 
