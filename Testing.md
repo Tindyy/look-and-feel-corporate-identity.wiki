@@ -39,3 +39,23 @@ Touch targets do not have sufficient size or spacing.
 
 ## manual tests
 
+### Keyboard navigation
+* Navigation is functional via the keyboard; links and buttons are accessible using the Tab key.
+* Issues: Focus states are not always visually prominent, making it harder to identify the current focus.
+
+### Colour contrast
+* Some text does not meet the required contrast ratio (4.5:1 for normal text). For example, smaller text on light backgrounds might be difficult for users with low vision.
+
+![image](https://github.com/user-attachments/assets/0c1bb8f3-f12f-427a-9960-96a120bf1615)
+
+
+### screenreader
+* The structure is reasonably accessible with semantic tags like <nav>, <section>, and headings.
+* Issues: Alt attributes for images are present but lack descriptive clarity, e.g., some icons have empty or non-informative alt attributes.
+
+### other
+* Magnification: Content scales well when zooming in up to 200%, maintaining readability and layout.
+* Additional observation: Some interactive elements lack proper ARIA roles or labels, impacting assistive technology users.
+
+
+
