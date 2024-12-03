@@ -28,5 +28,15 @@ Here is the [after](https://github.com/Tindyy/look-and-feel-corporate-identity/i
 
 
 
+## lo-fi and breakdown 
+
+### Lo-fi
+![WhatsApp Image 2024-12-03 at 13 41 33](https://github.com/user-attachments/assets/a3ad2846-f028-4566-9348-477a11a22d6a)
+
+
+
+### Breakdown
+![WhatsApp Image 2024-12-03 at 13 41 31](https://github.com/user-attachments/assets/fd363255-2101-419a-99be-687acb21ce08)
+
 
 
