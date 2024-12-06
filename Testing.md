@@ -53,9 +53,24 @@ Touch targets do not have sufficient size or spacing.
 * The structure is reasonably accessible with semantic tags like <nav>, <section>, and headings.
 * Issues: Alt attributes for images are present but lack descriptive clarity, e.g., some icons have empty or non-informative alt attributes.
 
+## heading and landmarks
+* Subheadings: Appear inline or as bullet points but are not marked as true headers.
+* Text content divided into sections, but lacking clear ARIA landmarks.
+
+## Interactive elements
+interactive elements like navigation links ("Home," "Log In") and buttons that lack clear visual focus states. Some text, styled as buttons, does not utilize semantic <button> tags.
+
+To improve: 
+* Add focus indicators for all interactive elements.
+* Use semantic HTML for buttons and links.
+* Ensure keyboard navigation works smoothly.
+
+
 ### other
 * Magnification: Content scales well when zooming in up to 200%, maintaining readability and layout.
 * Additional observation: Some interactive elements lack proper ARIA roles or labels, impacting assistive technology users.
+
+
 
 
 
